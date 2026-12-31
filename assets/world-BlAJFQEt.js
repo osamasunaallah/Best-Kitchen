@@ -1,0 +1,1 @@
+export{t as start}from"./world-DkfSrP0Q.js";
